@@ -26,7 +26,6 @@ requirements:
   run:
     - python >=${{ python_min }}
     - django >=3.2
-    - importlib-metadata
 
 tests:
   - python:
